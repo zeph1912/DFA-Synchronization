@@ -1,0 +1,1 @@
+Exact subset-walk distributions: normalized transporter systems 220 probability checks 23424 smallest success/lower bound 2.0

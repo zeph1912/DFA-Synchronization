@@ -1,0 +1,2 @@
+All ordered permutation pairs on 2..5 states 15016 {'intransitive': 3497, 'transitive': 11519, 'rounds': 16943, 'max_rounds': 2}
+Generated transitive systems on 8..256 states {'transitive': 300, 'rounds': 591, 'max_rounds': 8}

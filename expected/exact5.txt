@@ -1,0 +1,6 @@
+Complete labelled five-state binary tables: 9765625
+Minimum rank 1..5: 8063385 1270600 330840 86400 14400
+Realizable functions, summed over tables: 824476461
+Nonconstant idempotent contexts: 151083225
+No violation, then shortest lengths 0..5: 6147720 0 119549025 22563600 2606640 216240 0
+PASS

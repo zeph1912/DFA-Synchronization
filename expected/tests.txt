@@ -1,0 +1,54 @@
+All checks passed for seed 20261229
+cases = 400
+cases_without_permutation_letters = 57
+contractions = 845
+corrections_with_epoch_deletions = 125
+epoch_inverse_bins = 426364
+epochs = 624
+extra_deletions_beyond_F = 1583
+final_nontrivial_orbits = 121
+lazy_incoming_bags = 8461
+new_holes = 3906
+nonempty_deleted_target_redirects = 113
+nontrivial_returns = 483
+proper_initial_retractions = 73
+restored_old_holes = 5
+returns_across_checkpoints = 432
+returns_with_both_segments = 270
+root_already_fixed = 362
+All checks passed for seed 1337
+cases = 1600
+cases_without_permutation_letters = 228
+contractions = 3408
+corrections_with_epoch_deletions = 496
+epoch_inverse_bins = 1616855
+epochs = 2547
+extra_deletions_beyond_F = 6065
+final_nontrivial_orbits = 429
+lazy_incoming_bags = 32018
+new_holes = 14643
+nonempty_deleted_target_redirects = 272
+nontrivial_returns = 1960
+proper_initial_retractions = 284
+restored_old_holes = 10
+returns_across_checkpoints = 1737
+returns_with_both_segments = 1098
+root_already_fixed = 1448
+test runs per routine (cases may repeat): 405
+deterministic {'applications': 661, 'checks': 405, 'growth': 135, 'history': 9300, 'reintroduced': 20}
+randomized {'applications': 661, 'checks': 405, 'growth': 135, 'history': 9300, 'reintroduced': 20, 'retries': 1}
+PASS
+seed 908172
+cancellations 15
+completed_chains 400
+depth_sum 1174
+even_quotient 715
+explicit_bfs_checks 485
+historical_sets 837
+max_depth 8
+no_witness 10
+odd_historical_quotient 122
+rank_gain 1177
+reused_nonempty_prefixes 764
+successful 1240
+End-to-end comparisons 2301 {'yes': 2003, 'root-corrections': 1666, 'initial contractions': 3052, 'no': 298, 'timeouts': 231, 'fresh hits': 100, 'nondivisibility': 14, 'sampler trials': 381, 'sampler successes': 99, 'skip_backsteps': 14, 'later contractions': 78, 'old hits': 85, 'matched maps': 37}

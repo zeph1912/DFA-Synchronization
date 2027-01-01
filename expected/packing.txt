@@ -1,0 +1,1 @@
+Routing and small tensor checks passed {'square transposes': 327168, 'routed': 40544, 'borrowed layouts': 160, 'tensor evaluations': 2048, 'tensor messages': 64}

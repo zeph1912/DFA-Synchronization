@@ -1,0 +1,3 @@
+Five states, two letters. No mismatches.
+{'first_column_orbits': 47, 'direct_comparisons': 146875, 'yes': 114980, 'weighted_yes': 8063385, 'no': 31895, 'weighted_no': 1702240}
+{'root-corrections': 33665, 'initial contractions': 160770, 'timeouts': 18845, 'fresh hits': 8957, 'skip_backsteps': 557, 'nondivisibility': 512, 'sampler trials': 1642, 'sampler successes': 576, 'later contractions': 276, 'old hits': 64}

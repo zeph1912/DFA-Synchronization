@@ -1,0 +1,1 @@
+All four-state binary tables 65536 {'yes': 51520, 'root-corrections': 28098, 'initial contractions': 58896, 'no': 14016, 'timeouts': 9558, 'fresh hits': 3318, 'skip_backsteps': 222, 'nondivisibility': 134, 'sampler trials': 438, 'sampler successes': 134, 'later contractions': 63}
